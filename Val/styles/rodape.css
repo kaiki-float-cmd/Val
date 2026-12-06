@@ -1,0 +1,91 @@
+#rodape{
+    width: 100%;
+    height:auto;
+    min-height: 30vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    border-top:0.07em solid var(--cinza);
+    margin-top: 3em;
+    background-color: var(--laranja_muito_claro);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#rodape .newe{
+    width: 100%;
+    height: auto;
+    padding: 0.8em 5em;
+    background-color: var(--cinza_escu);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1em;
+}
+
+#rodape .newe img{
+    width: 4.3em;
+}
+
+#rodape .newe input{
+    width: 100%;
+    height: auto;
+    border-radius: 3em;
+    border: 0.07em solid var(--branco);
+    background: none;
+    padding: 0.7em 1em;
+    font-size: 1.1em;
+    outline: none;
+    color: var(--branco);
+
+}
+
+#rodape .newe input::placeholder{
+    color: var(--branco);
+}
+
+#rodape .newe .cad{
+    background-color: var(--laranja);
+    border: 0;
+}
+
+.newe .text{
+    display: flex;
+    align-items: center;
+    width: auto;
+    height: auto;
+    gap: 2em;
+    width: 100%;
+    text-wrap: nowrap;
+    margin-right: 2em;
+    color: var(--branco);
+}
+
+.newe .text .text_container{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+#rodape .rodape_container{
+    width: 80%;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3em 0;
+}
+
+#rodape a{
+    font-size: 1em;
+    text-decoration: none;
+    color: var(--preto);
+}
+
+.links{
+    width: 80%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 2em;
+}

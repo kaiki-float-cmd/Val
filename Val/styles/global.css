@@ -1,0 +1,30 @@
+:root {
+    --branco: #f2f4f6;
+    --branco_tran: #f4f6fc88;
+    --preto: #000;
+    --cinza: #cdcccc;
+    --cinza_escu: #5e5c5c;
+    --verde: #374f2b;
+    --verde_tran: #77a85f;
+    --verde_claro: rgba(127, 199, 91, 0.581);
+    --laranja:rgb(182, 129, 31);
+    --laranja_claro:rgb(236, 192, 111);
+    --laranja_bem_claro:rgb(254, 224, 169);
+    --laranja_muito_claro:rgba(255, 232, 187, 0.311);
+}
+
+@font-face {
+    font-family: "Lora";
+    src:  local("Lora Regular"), url("../fontes/lora/Lora-Regular.ttf") format("truetype");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Britany";
+    src:  local("Britany Regular"), url("../fontes/britany-lovely/Britany\ Lovely.ttf") format("truetype");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}

@@ -1,0 +1,133 @@
+#hero {
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    margin-top: 9.5em;
+}
+
+#hero .sol{
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 120%;
+    height:110%;
+    z-index: 2;
+}
+
+#hero .carrossel{
+    width: 110%;
+    height:120%;
+    position: absolute;
+    z-index: 1;
+    left: -5em;
+    top: 0;
+    transition: 0.15s;
+}
+
+#hero .carrossel_antes{
+    opacity: 0;
+}
+
+#hero .carrossel_anima{
+    opacity: 1;
+}
+
+#hero .carrossel .fundo{
+    width: 100%;
+    height: 100%;
+}
+
+#hero .marcador{
+    width: auto;
+    gap: 0.8em;
+    left: 50%;
+    bottom: -1%;
+    transform: translate(-50%);
+    z-index: 40;
+    display: flex;
+    position: absolute;
+}
+
+#hero .marcador .m{
+    width: 0.5em;
+    height: 0.5em;
+    border-radius: 50%;
+    border: 0.07em solid var(--preto);
+}
+
+#hero .marcador .m_active{
+    background-color: var(--preto);
+}
+
+.hero_container {
+    display: flex;
+    flex-direction: column;
+    gap: 3em;
+    z-index: 3;
+    width: 80%;
+}
+
+.hero_container .text .hero_titulo:nth-child(2){
+    margin-top: 1em;
+}
+
+.hero_container .text .hero_titulo{
+    font-family: lora;
+    width: 50%;
+    text-wrap: nowrap;
+}
+
+.hero_container h4 {
+    font-size: 1.8em;
+    font-weight: 200;
+    font-family: "Lora";
+    margin-top: 0.2em;
+    max-width: 40%;
+}
+
+.hero_container .ir_p_loja, #produtos .ir_p_loja{
+    display: flex;
+    font-size: 1.2em;
+    align-items: center;
+    justify-content: space-between;
+    padding:0.35em 0.8em;
+    border: 0;
+    width: 20%;
+    height:auto;
+    overflow: clip;
+    position: relative;
+    background: none;
+    text-wrap: nowrap;
+    border-radius: 0.4em 0.2em;
+    border: 0.06em solid var(--preto);
+    color: var(--preto);
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.hero_container .ir_p_loja::after{
+    width: 75%;
+    height: 100%;
+    content: "";
+    position: absolute;
+    background-color: var(--laranja_bem_claro);
+    left: 0;
+    top: 0;
+    z-index: -1;
+    transform: scaleX(0);
+    transition: 0.3s;
+    transform-origin: left;
+}
+
+.hero_container .ir_p_loja:hover::after{
+    transform: scaleX(1);
+}
+
+.hero_container .ir_p_loja img{
+    width: 1.4em;
+    rotate: 180deg;
+}

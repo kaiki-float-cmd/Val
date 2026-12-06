@@ -1,0 +1,11 @@
+.hero_titulo,
+.hero_subtitulo {
+    visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero_titulo,
+    .hero_subtitulo {
+        visibility: visible;
+    }
+}

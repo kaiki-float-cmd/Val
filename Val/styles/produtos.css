@@ -1,0 +1,120 @@
+#produtos {
+    width: 100%;
+    font-family: lora;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4em 0;
+}
+
+.produtos_container {
+    width: 88%;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    row-gap: 5em;
+    column-gap:1em;
+    place-items: center;
+}
+
+.prod {
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4em;
+    height: auto;
+}
+
+.prod_img{
+    width: auto;
+    overflow: clip;
+}
+
+.prod_img:hover img{
+    transform: scale(1.08);
+    transition: 0.15s;
+}
+
+.prod img{
+    width: 100%;
+    object-fit: cover;
+}
+
+.prod .titulo {
+    padding: 0.6em 0;
+    font-weight: 100;
+    line-height: 1.5em;
+    font-family: "Lora";
+    font-size: 1.3em;
+    width: 100%;
+}
+
+.precos {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.4em;
+}
+
+.menor {
+    font-size: 0.6em;
+    font-weight: 100;
+}
+
+.preco {
+    width: 100%;
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    font-weight: 300;
+}
+
+.compra {
+    display: flex;
+    width: 100%;
+    gap: 0.5em;
+    margin-top: 0.5em;
+}
+
+.cont_prod {
+    width: auto;
+    display: flex;
+    gap: 0.5em;
+    align-items: center;
+    padding: 0.7em;
+    border: 0.07em solid var(--cinza);
+    border-radius: 3em;
+}
+
+.cont_prod img {
+    width: 1em;
+    cursor: pointer;
+}
+
+.cont_number {
+    width: 2em;
+    border: 0;
+    background: none;
+    margin-left: 1em;
+}
+
+.comprar {
+    width: 100%;
+    font-size: 1em;
+    border-radius: 3em;
+    border: 0;
+    background-color: var(--laranja);
+    color: var(--branco);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.comprar:hover{
+    transform: scale(1.04);
+}
+
+.comprar:active{
+    transform: scale(0.98);
+}

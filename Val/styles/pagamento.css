@@ -1,0 +1,145 @@
+.endereco, .cad_end{
+    display: none;
+    flex-direction: column;
+    gap: 0.4em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.endereco{
+    padding: 0.4em;
+    width: 80%;
+    display: flex;
+    margin: 0 auto;
+}
+
+label{
+    width: 80%;
+    height: auto;
+    display: flex;
+    gap: 1em;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card_ende{
+    display: flex;
+    width: 100%;
+    padding:0.3em 1em;
+    border: 0.07em solid var(--cinza);
+    font-weight: 100;
+    gap: 1em;
+    border-radius: 0.5em;
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.etique{
+    padding: 0.7em 1.3em;
+    border: 0.07em solid var(--cinza);
+    border-radius: 3em;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    margin: 0 auto;
+}
+
+.valores{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.5em;
+    margin-top: 1em;
+}
+
+.card_ende:hover{
+    transform: scale(1.03);
+}
+
+.ende_modal{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.btn_ende{
+    width: 80%;
+    height: 2.3em;
+    font-size: 1em;
+    border: 0;
+    border-radius: 3em;
+    color: var(--branco);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+    margin-top: 2.2em;
+}
+
+.btn_ende:hover p{
+    transform: scale(1.03);
+}
+
+.btn_ende:hover img{
+    transform: translateY(-0.3em);
+    cursor: pointer;
+}
+
+.btn_ende p{
+    width: 55%;
+    height: 100%;
+    background-color: var(--laranja);
+    text-align: center;
+    align-content: center;
+    border-radius: 3em;
+    transition: 0.2s;
+}
+
+.btn_ende img{
+    width: 1.4em;
+    rotate: 180deg;
+    transition: 0.2s;
+}
+
+.met_pag{
+    width: 80%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap:1.3em;
+    align-items: center;
+    place-items: center;
+    margin: 0 auto;
+    margin-top: 1em;
+}
+
+.met_pag label{
+    width: 100%;
+    display: flex;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+.form_box .met_pag input{
+    width: 1em;
+    height: 1em;
+}
+
+.form_box .btn_comprar{
+    width: 80%;
+    margin: 1.5em auto; 
+    transition: 0.2s;  
+}
+
+.form_box .btn_comprar:hover{
+    transform: scale(1.03);
+}
+
+.container_apvd{
+    width: 50%;
+}
+
+.container_apvd .infos{
+    border: 0;
+}
+
+.container_apvd .produtos .produtos_container_car .prod_car{
+    border:0;
+}

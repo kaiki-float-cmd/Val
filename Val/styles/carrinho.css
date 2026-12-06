@@ -1,0 +1,125 @@
+.carrinho{
+    width: 30%;
+    position: fixed;
+    height:100vh;
+    background-color: var(--branco);
+    top: 0;
+    right: 0;
+    z-index:1000;
+    padding:2em 0.9em;
+    display: none;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    transform: translate(150%);
+    transition: 0.3s;
+    overflow-y: auto;
+}
+
+.carrinho_container{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.carrinho_container .prod .titulo{
+    font-size: 2em;
+}
+
+.remover_caixa{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.1em;
+    margin: 0 auto;
+    margin-bottom: -2em;
+}
+
+.carrinho_container .prod{
+    scale: 0.9;
+}
+
+.carrinho_container .prod .remove{
+    width: 5.8em;
+    background-color: var(--branco);
+    border-radius: 50%;
+    padding: 2em;
+    rotate: 45deg;
+}
+
+.carrinho_container .prod img{
+    scale: 0.8;
+}
+
+.carrinho h2{
+    font-size: 2.3em;
+    font-weight: 100;
+}
+
+.car{
+    position: relative;
+}
+
+.car_cont{
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.fundo_escuro{
+    position: fixed;
+    z-index: 660;
+    background-color: var(--preto);
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    display: none;
+    opacity: 0;
+    transition: 0.2s;
+}
+
+.topo, .baixo{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    top: 4%;
+    left: 10%;
+}
+
+.baixo{
+    bottom: -80%;
+    flex-direction: column;
+    gap: 0.2em;
+}
+
+.baixo button{
+    width: 100%;
+    font-size: 1.1em;
+    margin-top: 0.6em;
+    padding: 0.45em;
+    background-color: var(--laranja);
+    border: 0;
+    color: var(--branco);
+}
+
+.topo .fechar{
+    width: auto;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    font-size: 1.2em;
+    border: 0;
+    background: none;
+    cursor: pointer;
+}
+
+.topo .fechar img{
+    width: 0.8em;
+    rotate: -90deg;
+}

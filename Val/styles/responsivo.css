@@ -1,0 +1,358 @@
+body {
+    overflow-x: clip;
+}
+
+.menu_botao {
+    display: none;
+}
+
+/* tablet e telas menores que 1100px */
+
+@media (max-width: 1100px) {
+    body {
+        height: auto;
+    }
+
+    /* cabeçalho vira menu */
+
+    #cabecalho {
+        height: 5em !important;
+    }
+
+    .cabecalho_container {
+        width: 90%;
+        gap: 0.8em;
+    }
+
+    .logo_caixa {
+        margin-right: auto;
+    }
+
+    #cabecalho .logo {
+        width: 6em;
+        display: block;
+    }
+
+    #cabecalho .login {
+        font-size: 1em;
+        padding-left: 1.2em;
+    }
+
+    .menu_botao {
+        display: block;
+        position: relative;
+        width: 2.8em;
+        height: 2.8em;
+        border: 0;
+        border-radius: 50%;
+        background: var(--branco);
+        cursor: pointer;
+    }
+
+    .menu_botao span {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: 1.2em;
+        height: 2px;
+        border-radius: 2px;
+        background-color: var(--preto);
+        transition: 0.3s;
+    }
+
+    .menu_botao span:nth-child(1) {
+        transform: translate(-50%, -0.25em);
+    }
+
+    .menu_botao span:nth-child(2) {
+        transform: translate(-50%, 0.25em);
+    }
+
+    #cabecalho.menu_aberto .menu_botao span:nth-child(1) {
+        transform: translate(-50%, 0) rotate(45deg);
+    }
+
+    #cabecalho.menu_aberto .menu_botao span:nth-child(2) {
+        transform: translate(-50%, 0) rotate(-45deg);
+    }
+
+    #cabecalho nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 1.5em 5% 2em;
+        background-color: var(--branco);
+        clip-path: inset(0 0 100% 0);
+        pointer-events: none;
+        transition: clip-path 0.5s cubic-bezier(0.77, 0, 0.175, 1);
+    }
+
+    #cabecalho.menu_aberto nav {
+        clip-path: inset(0 0 0 0);
+        pointer-events: auto;
+    }
+
+    #cabecalho ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.3em;
+    }
+
+    #cabecalho ul li a {
+        font-size: 1.3em;
+    }
+
+    /* hero */
+
+    .hero_container {
+        width: 88%;
+        margin-top: 7em;
+    }
+
+    .hero_container h4 {
+        max-width: 70%;
+    }
+
+    .hero_container .ir_p_loja,
+    #produtos .ir_p_loja {
+        width: 40%;
+        min-width: 15em;
+    }
+
+    #hero .carrossel {
+        width: 110%;
+        left: -5%;
+    }
+
+    .hero_prop {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        z-index: 3;
+        min-height: 0;
+        justify-content: flex-start;
+        padding: 0 5% 3em;
+        color: var(--verde);
+    }
+
+    .hero_prop_container {
+        margin-top: 0;
+    }
+
+    .hero_prop_container h1 {
+        font-size: 4em;
+    }
+
+    /* sobre */
+
+    #sobre {
+        margin: 0;
+        padding: 3em 5% 1em;
+    }
+
+    #sobre .sobre_container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1em;
+        align-items: stretch;
+    }
+
+    #sobre .card {
+        min-width: 0;
+        padding: 2em 1.2em;
+        border-bottom: 0.07em solid var(--verde);
+    }
+
+    #sobre .card h1 {
+        font-size: 1.6em;
+    }
+
+    #sobre .card1,
+    #sobre .card3,
+    #sobre .card5 {
+        margin-top: 0;
+    }
+}
+
+/* tablet em pé */
+
+@media (max-width: 900px) {
+
+    /* galeria */
+
+    #galeria {
+        gap: 3em;
+        padding: 4em 0;
+    }
+
+    #galeria .text {
+        width: 90%;
+    }
+
+    #galeria h4 {
+        padding: 0 2%;
+        font-size: 1.2em;
+    }
+
+    #galeria .cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5em 0.8em;
+        width: 92%;
+        margin: 0 auto;
+        align-items: start;
+    }
+
+    #galeria .cards .card1,
+    #galeria .cards .card2,
+    #galeria .cards .card4 {
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+    #galeria .cards .card2,
+    #galeria .cards .card4 {
+        margin-top: 3em;
+    }
+
+    #galeria .cards .card h4 {
+        font-size: 1.2em;
+    }
+
+    /* produtos */
+
+    #produtos {
+        padding: 4em 0;
+    }
+
+    #produtos .produtos_container {
+        width: 90%;
+    }
+
+    #produtos .produtos_container .text {
+        grid-column: 1 / -1;
+        margin-right: 0;
+        gap: 1.5em;
+    }
+
+    #produtos .produtos_container .text h4 {
+        padding-right: 0;
+        font-size: 1.2em;
+        margin-bottom: 0.5em;
+    }
+
+    #produtos .produtos_container img:last-of-type {
+        grid-column: 1 / -1;
+        aspect-ratio: 16 / 9;
+    }
+
+    /* rodapé */
+
+    #rodape .rodape_container {
+        width: 90%;
+    }
+
+    #rodape {
+        flex-direction: column;
+        align-items: center;
+        gap: 2em;
+    }
+
+    .rodape_letreiro {
+        position: relative;
+        left: auto;
+        transform: none;
+    }
+
+    .links {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 1.5em;
+    }
+
+    #rodape a {
+        font-size: 1.1em;
+    }
+}
+
+/* celular */
+
+@media (max-width: 700px) {
+    h1 {
+        font-size: clamp(2.3rem, 10.5vw, 4rem);
+    }
+
+    .hero_titulo {
+        font-size: clamp(2.8rem, 15vw, 5.5rem);
+    }
+
+    #hero .carrossel {
+        height: 100%;
+    }
+
+    #hero .sol,
+    #hero .carrossel .fundo {
+        object-fit: cover;
+    }
+
+    .hero_container {
+        margin-top: 6.5em;
+        gap: 1.8em;
+    }
+
+    .hero_container h4 {
+        max-width: 100%;
+        font-size: 1.15em;
+    }
+
+    .hero_container .ir_p_loja,
+    #produtos .ir_p_loja {
+        width: 100%;
+        max-width: 16em;
+        min-width: 0;
+        font-size: 1.1em;
+    }
+
+    .hero_prop {
+        padding: 0 6% 2.5em;
+    }
+
+    .hero_prop_container {
+        gap: 1em;
+    }
+
+    .hero_prop_container h1 {
+        font-size: 3.2em;
+    }
+
+    .hero_prop_container h4 {
+        font-size: 1em;
+    }
+
+    #sobre .sobre_container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #sobre .card h1 {
+        font-size: 1.5em;
+    }
+
+    #galeria .cards {
+        width: 94%;
+    }
+}
+
+@media (max-width: 520px) {
+    #sobre .sobre_container {
+        grid-template-columns: 1fr;
+    }
+
+    #produtos .produtos_container {
+        grid-template-columns: 1fr;
+    }
+
+    #produtos .produtos_container img {
+        aspect-ratio: 4 / 3;
+        height: auto;
+    }
+}

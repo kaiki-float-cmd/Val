@@ -1,0 +1,186 @@
+.compra_container{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    height: auto;
+    justify-content: baseline;
+    margin: 0 auto;
+    padding: 8em 0;
+    gap: 0.5em;
+}
+
+.titulo, .titulo2{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 1em 0;
+}
+
+.titulo2{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 2em 0;
+    font-weight: 100;
+    font-size: 2.2em;
+}
+
+.logo_caixa{
+    display: flex;
+    align-items: center;
+    gap: 2.5em;
+}
+
+.logo_caixa .seta_voltar{
+    width: 1.6em;
+    rotate: -90deg;
+}
+
+.produtos{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.2em;
+}
+
+.produtos h2:nth-child(1){
+    font-size: 2.3em;
+}
+
+.produtos_container_car{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4em;
+}
+
+
+.produtos_container_car .prod_car{
+    flex-direction: row;
+    width: 80%;
+    gap: 3em;
+    align-items: center;
+    height: auto;
+    padding:0 1.3em;
+    border: 0.07em solid var(--cinza);
+    border-radius: 0.8em;
+}
+
+.produtos_container_car .prod_car img{
+    width: 8em;
+}
+
+.produtos_container_car .prod_car .titulo{
+    font-size: 1.4em;
+}
+
+.produtos_container_car .prod_car .precos{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.compra_infos{
+    width: 80%;
+    height:auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 0 auto;
+    grid-gap:0.5em;
+}
+
+.form_caixa{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8em;
+    border: 0.07em solid var(--cinza);
+    border-radius: 0.8em;
+    padding: 2em;
+}
+
+.quant{
+    display: flex;
+    gap: 0.2em;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    gap: 0.5em;
+}
+
+.form input{
+    width: 60%;
+    padding: 0.7em 1.3em;
+    border: 0.07em solid var(--cinza);
+    background: none;
+    font-size: 1.1em;
+    border-radius: 3em;
+    outline: none;
+}
+
+.form_caixa input:nth-child(2){
+    border: none;
+    background: var(--laranja);
+    color: var(--branco);
+    transition: 0.3s;
+}
+
+.form_caixa input:nth-child(2):hover{
+    transform: scale(1.03);
+}
+
+.form_caixa button:nth-child(2):active{
+    transform: scale(0.98);
+}
+
+.infos{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9em;
+    padding: 2em;
+    border-radius: 0.8em;
+    border: 0.07em solid var(--cinza);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.infos h2{
+    font-weight: 500;
+}
+
+.infos h3{
+    font-weight: 100;
+    display: flex;
+}
+
+/* mais prods */
+
+.mais_prods{
+    width: 80%;
+    height: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap:0.8em;
+    place-items: center;
+    margin: 0 auto;
+    padding-top: 4em;
+}
+
+.produtos_container_car .prod .remover_caixa{
+    width: 20%;
+    padding: 4em;
+    display: grid;
+    place-items: center;
+    margin: 0;
+}
+
+.produtos_container_car .prod .remove{
+    width: 1.3em;
+    rotate: 45deg;
+}

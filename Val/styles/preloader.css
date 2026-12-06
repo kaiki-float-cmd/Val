@@ -1,0 +1,84 @@
+#preloader {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--verde);
+    color: var(--branco);
+    overflow: hidden;
+    animation: preloader_seguranca 0.1s 12s forwards;
+    display: none;
+}
+
+@keyframes preloader_seguranca {
+    to {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+#preloader .preloader_container {
+    width: min(36em, 78vw);
+}
+
+#preloader .preloader_logo {
+    width: 100%;
+    height: auto;
+    display: block;
+    overflow: hidden;
+}
+
+#preloader .preloader_rodape {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    padding: 0 5% 2.2em;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+#preloader .preloader_texto {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 200;
+    font-size: 0.8em;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    opacity: 0.7;
+}
+
+#preloader .preloader_contador {
+    display: flex;
+    align-items: flex-start;
+    font-family: "Lora";
+    font-size: clamp(3rem, 9vw, 7rem);
+    font-weight: 100;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+}
+
+#preloader .preloader_contador small {
+    font-size: 0.3em;
+    margin-top: 0.5em;
+    margin-left: 0.2em;
+}
+
+#preloader .preloader_barra {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 0.3em;
+    background-color: var(--verde_tran);
+    transform: scaleX(0);
+    transform-origin: left;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #preloader {
+        display: none;
+    }
+}

@@ -1,0 +1,11 @@
+.form_box .form input{
+    width: 65%;
+}
+
+.form_box .form{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4em;
+    align-items: center;
+}

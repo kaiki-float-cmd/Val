@@ -1,0 +1,240 @@
+#cabecalho {
+    width: 100%;
+    height: auto;
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%);
+    z-index: 90;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8em;
+    align-items: center;
+    color: var(--preto);
+    transition: 0.3s;
+    background-color: var(--branco);
+    padding-top: 0.7em;
+}
+
+.cabecalho_container{
+    width: 90%;
+    height: auto;
+    max-height: 5em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#cabecalho .logo {
+    width: 6.5em;
+}
+
+#cabecalho .form_sair .sair_btn{
+    display: flex;
+    align-items: center;
+    border: none;
+    background: none;
+    gap: 1.2em;
+    cursor: pointer;
+}
+
+#cabecalho .form_sair .sair_btn:hover img{
+    transform: translateY(-0.4em);
+}
+
+#cabecalho .form_sair .sair_btn img{
+    width: 1.4em;
+    height: 1.4em;
+    rotate: -90deg;
+    transition: 0.2s;
+}
+
+#cabecalho .perfil img{
+    width: 2.2em;
+}
+
+#cabecalho .perfil{
+    border: none;
+    background: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#cabecalho .perfil:hover{
+    transform: scale(1.07);
+}
+
+#cabecalho .pesquisa{
+    width: 55%;
+    height: 2.5em;
+    display: flex;
+    align-items: center;
+    border: 0.05em solid var(--cinza);
+    border-radius: 4em;
+    padding: 0 0.8em;
+}
+
+#cabecalho .pesquisa .pesq{
+    width: 100%;
+    height: 100%;
+    font-size: 1em;
+    padding: 0.6em;
+    background: none;
+    border: 0;
+    outline: none;
+    font-weight: 100;
+    font-family: lora;
+}
+
+#cabecalho .pesquisa .pesq::placeholder{
+    color: var(--preto);
+}
+
+#cabecalho .pesquisa img{
+    width: 1.5em;
+    margin: 0.2em;
+}
+
+#cabecalho nav{
+    width: 100%;
+    height: auto;
+    border-top: 0.07em solid var(--cinza);
+    padding:1em 5.8em;
+}
+
+#cabecalho ul {
+    display: flex;
+    gap: 6em;
+    align-items: center;
+}
+
+#cabecalho ul li {
+    list-style: none;
+}
+
+#cabecalho ul li a {
+    color:inherit;
+    text-decoration: none;
+    position: relative;
+    font-size: 0.9em;
+    display: flex;
+    gap: 0.6em;
+    align-items: center;
+}
+
+#cabecalho ul li a img{
+    width: 0.8em;
+    rotate: -180deg;
+    transition: 0.2s;
+}
+
+#cabecalho ul li a:hover img{
+    transform: translateY(-0.2em);
+}
+
+#cabecalho ul li a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -1.6px;
+    width: 70%;
+    height: 0.1em;
+    background-color: var(--preto);
+    transform: scaleX(0);
+    transition: 0.3s;
+    transform-origin: left;
+}
+
+#cabecalho ul li a:hover::after{
+    transform: scaleX(1);
+}
+
+#cabecalho .login, #cabecalho .cadastro{
+    font-size: 1.1em;
+    display: flex;
+    gap: 0.6em;
+    align-items: center;
+    padding-left: 0.8em;
+    border: 0;
+    background:none;
+    transition: 0.3s;
+    cursor: pointer;
+    border-radius: 0.2em 0.1em;
+}
+
+#cabecalho .login:hover img, #cabecalho .cadastro:hover img{
+    transform: translate(0.3em);
+}
+
+#cabecalho .login .circulo, #cabecalho .cadastro .circulo{
+    width: auto;
+    height: auto;
+    padding: 0.3em;
+    background-color: var(--branco);
+    display: grid;
+    place-items: center;
+}
+
+#cabecalho .login img, #cabecalho .cadastro img{
+    width: 1.1em;
+    transition: 0.3s;
+}
+
+#cabecalho .car{
+    width: 2.3em;
+    height: 2.3em;
+    border: 0;
+    background-color: var(--branco);
+    padding: 0.1em;
+    border-radius: 0.2em;
+    cursor: pointer;
+}
+
+#cabecalho .car img{
+    width: 100%;
+}
+
+#cabecalho .car:hover{
+    animation: anima_car 0.4s;
+}
+
+@keyframes anima_car{
+    0%{
+        transform: translateY(-0.1em) rotate(10deg) scale(1.1);
+    }
+    50%{
+        transform: translateY(0.1em) rotate(-10deg) scale(1.12);
+    }
+    100%{
+        transform: translateY(0em) rotate(0deg) scale(1);
+    }
+}
+
+.modal_perfil{
+    position: absolute;
+    right: 3%;
+    top: 50%;
+    padding: 1em;
+    border: 0.07em solid var(--cinza);
+    background-color: var(--branco);
+    border-radius: 0.7em;
+    z-index: 1100;
+    box-shadow: 2px 2px 3px var(--cinza_escu);
+    display: none;
+    flex-direction: column;
+    transition: 0.2s;
+    gap: 1em;
+    opacity: 0;
+}
+
+.modal_perfil a{
+    color: var(--preto);
+    text-decoration: none;
+}
+
+.modal_perfil .fechar_perfil{
+    width: 1.1em;
+    height: 1.1em;
+    rotate: -45deg;
+    margin: 0.3em 0;
+}
